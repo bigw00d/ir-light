@@ -1,0 +1,21 @@
+# ESP-IDF build output
+build/
+managed_components/
+
+# sdkconfig: commit sdkconfig.defaults instead
+sdkconfig
+sdkconfig.old
+
+# VS Code (machine-specific paths); keep extensions.json only
+.vscode/*
+!.vscode/extensions.json
+
+# Clangd / misc
+.cache/
+compile_commands.json
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets (Wi-Fi SSID/password etc.)
+main/secrets.h
